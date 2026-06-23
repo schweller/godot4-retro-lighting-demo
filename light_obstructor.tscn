@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://2urivntbqawf"]
+
+[ext_resource type="Script" uid="uid://mf5x8eqwmq8s" path="res://light_obstructor.gd" id="1_j7jsh"]
+
+[node name="LightObstructor" type="Node2D" unique_id=822389527]
+script = ExtResource("1_j7jsh")
